@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sunbeam Registration Form</title>
+    <style>
+        body { font-family: Arial; margin: 30px; }
+        .logo { text-align: center; }
+        .logo img { width: 350px; height: 120px; object-fit: contain; }
+        h1 { text-align: center; }
+        .container { display: flex; justify-content: center; gap: 15px; margin-top: 50px; }
+        .video { width: 450px; height: 250px; }
+        .form { width: 420px; }
+        .form-row { display: flex; align-items: center; margin-bottom: 8px; }
+        label { width: 130px; font-weight: bold; }
+        input[type="text"], input[type="email"], input[type="password"],
+        input[type="date"], select, textarea { width: 155px; }
+        table { width: 70%; margin: 30px auto; border-collapse: collapse; }
+        th, td { border: 1px solid black; padding: 8px; text-align: center; }
+    </style>
+</head>
+
+<body>
+
+    <div class="logo">
+        <img src="sunbeam_logo.jpg" alt="Sunbeam Logo">
+    </div>
+
+    <h1>Sunbeam Registration Form</h1>
+
+    <div class="container">
+
+        
+        <!-- YouTube Video -->
+        <div class="video">
+
+    <iframe
+        src="https://www.youtube-nocookie.com/embed/FID79WEbpTc"
+        title="Sunbeam Institute Video"
+        width="450"
+        height="250"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+    <p>
+        <a href="https://www.youtube.com/watch?v=FID79WEbpTc"
+           target="_blank">
+            Watch on YouTube
+        </a>
+     </p>
+
+    </div>
+        <!-- Registration Form -->
+        <div class="form">
+            <form>
+                <div class="form-row">
+                    <label>Name:</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="form-row">
+                    <label>BirthDate:</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Email:</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Password:</label>
+                    <input type="password" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Address:</label>
+                    <textarea rows="4"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <label>Gender:</label>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </div>
+
+                <div class="form-row">
+                    <label>Upload Photo:</label>
+                    <input type="file">
+                </div>
+
+                <div class="form-row">
+                    <label>Select your Course:</label>
+                    <select>
+                        <option>Select Course</option>
+                        <option>Java</option>
+                        <option>Python</option>
+                        <option>Web Development</option>
+                        <option>Data Science</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label>Skill Set:</label>
+                    <input type="checkbox"> Java
+                    <input type="checkbox"> CPP
+                    <input type="checkbox"> OS
+                </div>
+
+                <div class="form-row">
+                    <label></label>
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Course Information Table at the Bottom -->
+    <h3 align="center">Course Information</h3>
+
+    <table>
+        <tr>
+            <th colspan="3">Available Courses</th>
+        </tr>
+        <tr>
+            <th>Course Name</th>
+            <th>Duration</th>
+            <th>Fees</th>
+        </tr>
+        <tr>
+            <td>Java</td>
+            <td>3 Months</td>
+            <td>15000</td>
+        </tr>
+        <tr>
+            <td>Python</td>
+            <td>3 Months</td>
+            <td>12000</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Other Courses</td>
+            <td>Data Science</td>
+            <td>20000</td>
+        </tr>
+        <tr>
+            <td>Web Development</td>
+            <td>18000</td>
+        </tr>
+    </table>
+
+    <h2 align="center">Thank You!</h2>
+    <h4 align="center">Sunbeam Institute</h4>
+    <h5 align="center">Explore New Opportunities</h5>
+    <h6 align="center">End of Registration Page</h6>
+
+</body>
+</html>
